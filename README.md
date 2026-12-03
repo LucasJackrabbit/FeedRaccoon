@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="icons/icon128.png" alt="FeedRaccoon Logo" width="96" height="96" />
-  <h1>FeedRaccoon</h1>
+  <img src="img/feedraccoon-marquee-1400x560.png" alt="FeedRaccoon banner" width="1400" height="560" />
   <p><strong>A fast, feature-rich RSS/Atom feed reader & notifier built for modern browsers.</strong></p>
 
   <!-- Badges (Replace placeholder links with your actual repo/store URLs) -->
@@ -21,6 +20,7 @@
       <img src="https://img.shields.io/badge/Patreon-Support%20FeedRaccoon-FF424D?style=flat-square&logo=patreon&logoColor=white" alt="Patreon" />
     </a>
   </p>
+  <img src="icons/icon128.png" alt="FeedRaccoon Logo" width="96" height="96" />
 </div>
 
 ---
