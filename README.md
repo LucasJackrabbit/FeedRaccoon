@@ -20,7 +20,6 @@
       <img src="https://img.shields.io/badge/Patreon-Support%20FeedRaccoon-FF424D?style=flat-square&logo=patreon&logoColor=white" alt="Patreon" />
     </a>
   </p>
-  <img src="icons/icon128.png" alt="FeedRaccoon Logo" width="96" height="96" />
 </div>
 
 ---
@@ -90,7 +89,8 @@ Want to see what's currently being built or planned for future releases?
 * **Discord Server:** Join other RSS enthusiasts, share OPML starter packs, and chat in real time on **[FeedRaccoon Discord](https://discord.gg/HX2P9Sz6F)**.
 * **Live Showcase:** Browse the public demo and landing pages at **[FeedRaccoon Showcase](https://feedraccoon.pages.dev/)**.
 * **Support Development:** FeedRaccoon is built with passion and caffeine. If it saves you time every day, consider supporting future updates on **[Patreon](https://www.patreon.com/c/FeedRaccoon)**!
-
+  
+<img src="icons/icon128.png" alt="FeedRaccoon Logo" width="96" height="96" />
 ---
 
 <div align="center">
