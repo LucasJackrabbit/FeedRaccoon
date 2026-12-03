@@ -30,7 +30,7 @@ Welcome to the official GitHub hub for **FeedRaccoon**! Whether you're here to d
 
 FeedRaccoon helps you rummage through the web without algorithms-bringing your favorite blogs, news sites, and feeds straight to your browser toolbar and side panel.
 
-Explore the live **[FeedRaccoon Showcase](https://feedraccoon.pages.dev/)** to see the project in action and preview the latest design and public pages.
+Explore the **[FeedRaccoon Showcase](https://feedraccoon.pages.dev/)** website to see the project in action and preview the latest design and public pages.
 
 ---
 
@@ -76,14 +76,6 @@ Got an idea that would make your RSS workflow even better? **[Submit a Feature R
 
 ---
 
-## 🗺️ Roadmap & Progress
-
-Want to see what's currently being built or planned for future releases?
-* Check  **[Project Board / Milestones](../../milestones)** for upcoming versions.
-* Browse issues tagged with [`good first issue`](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or [`enhancement`](../../issues?q=is%3Aissue+is%3Aopen+label%3Aplanned).
-
----
-
 ## 💬 Community & Support
 
 * **Discord Server:** Join other RSS enthusiasts, share OPML starter packs, and chat in real time on **[FeedRaccoon Discord](https://discord.gg/HX2P9Sz6F)**.
@@ -92,7 +84,8 @@ Want to see what's currently being built or planned for future releases?
   
 
 ---
-<img src="icons/icon128.png" alt="FeedRaccoon Logo" width="96" height="96" />
+
 <div align="center">
+  <img src="icons/icon128.png" alt="FeedRaccoon Logo" width="96" height="96" />
   <sub>Built with 🦝 and clean XML. Happy reading!</sub>
 </div>
