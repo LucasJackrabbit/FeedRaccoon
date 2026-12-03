@@ -6,7 +6,7 @@
   <!-- Badges (Replace placeholder links with your actual repo/store URLs) -->
   <p>
     <a href="https://github.com/LucasJackrabbit/FeedRaccoon/releases">
-      <img src="https://img.shields.io/badge/version-3.2.0-orange.svg?style=flat-square" alt="Version" />
+      <img src="https://img.shields.io/badge/version-3.2.1-orange.svg?style=flat-square" alt="Version" />
     </a>
     <a href="#browser-support">
       <img src="https://img.shields.io/badge/manifest-v3-blue.svg?style=flat-square" alt="Manifest V3" />
@@ -52,10 +52,10 @@ FeedRaccoon runs on a unified **Manifest V3** architecture across major desktop 
 
 | Browser | Status | Store Link |
 | :--- | :--- | :--- |
-| **Mozilla Firefox** | ✅ Processing | [Firefox Add-ons (AMO)](#) |
-| **Microsoft Edge** | ✅ Processing | [Edge Add-ons Store](#) |
-| **Google Chrome / Brave** | ✅ Processing | [Chrome Web Store](#) |
-| **Opera** | ✅ Processing | [Opera Web Store](#) |
+| **Mozilla Firefox** | ✅ Processing | [Firefox Add-ons (AMO)](https://addons.mozilla.org/firefox/addon/feedraccoon/) |
+| **Microsoft Edge** | ✅ Processing | [Edge Add-ons Store](https://microsoftedge.microsoft.com/addons/detail/feedraccoon/pgdcfapjphafjibgcklmalbojnpneach) |
+| **Google Chrome / Brave** | ✅ Processing | [Chrome Web Store](https://chromewebstore.google.com/detail/feedraccoon/dlebnfiagkggpdjjfofalggnbejplpnd) |
+| **Opera** | ✅ Processing | [Opera Web Store](https://addons.opera.com/extensions/details/feedraccoon/) |
 
 ---
 
@@ -80,16 +80,16 @@ Got an idea that would make your RSS workflow even better? **[Submit a Feature R
 ## 🗺️ Roadmap & Progress
 
 Want to see what's currently being built or planned for future releases?
-* Check our **[Project Board / Milestones](../../milestones)** for upcoming versions.
+* Check  **[Project Board / Milestones](../../milestones)** for upcoming versions.
 * Browse issues tagged with [`good first issue`](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or [`enhancement`](../../issues?q=is%3Aissue+is%3Aopen+label%3Aplanned).
 
 ---
 
 ## 💬 Community & Support
 
-* **Discord Server:** Join other RSS enthusiasts, share OPML starter packs, and chat in real time on **[FeedRaccoon Discord](#)**.
+* **Discord Server:** Join other RSS enthusiasts, share OPML starter packs, and chat in real time on **[FeedRaccoon Discord](https://discord.gg/HX2P9Sz6F)**.
 * **Live Showcase:** Browse the public demo and landing pages at **[FeedRaccoon Showcase](https://feedraccoon.pages.dev/)**.
-* **Support Development:** FeedRaccoon is built with passion and caffeine. If it saves you time every day, consider supporting future updates on **[Patreon](#)**!
+* **Support Development:** FeedRaccoon is built with passion and caffeine. If it saves you time every day, consider supporting future updates on **[Patreon](https://www.patreon.com/c/FeedRaccoon)**!
 
 ---
 
