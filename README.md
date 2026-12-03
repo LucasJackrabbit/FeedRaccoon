@@ -90,9 +90,9 @@ Want to see what's currently being built or planned for future releases?
 * **Live Showcase:** Browse the public demo and landing pages at **[FeedRaccoon Showcase](https://feedraccoon.pages.dev/)**.
 * **Support Development:** FeedRaccoon is built with passion and caffeine. If it saves you time every day, consider supporting future updates on **[Patreon](https://www.patreon.com/c/FeedRaccoon)**!
   
-<img src="icons/icon128.png" alt="FeedRaccoon Logo" width="96" height="96" />
----
 
+---
+<img src="icons/icon128.png" alt="FeedRaccoon Logo" width="96" height="96" />
 <div align="center">
   <sub>Built with 🦝 and clean XML. Happy reading!</sub>
 </div>
