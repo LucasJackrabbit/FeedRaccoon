@@ -5,7 +5,7 @@
   <!-- Badges (Replace placeholder links with your actual repo/store URLs) -->
   <p>
     <a href="https://github.com/LucasJackrabbit/FeedRaccoon/releases">
-      <img src="https://img.shields.io/badge/version-3.2.1-orange.svg?style=flat-square" alt="Version" />
+      <img src="https://img.shields.io/badge/version-3.3.0-orange.svg?style=flat-square" alt="Version" />
     </a>
     <a href="#browser-support">
       <img src="https://img.shields.io/badge/manifest-v3-blue.svg?style=flat-square" alt="Manifest V3" />
